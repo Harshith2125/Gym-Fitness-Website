@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>GYM Fitness</title>
+    <link rel="stylesheet" href="./assets/css/project.css">
+</head>
+<body>
+    <header>
+   <nav>
+    <div>
+              <h1>GYM Fitness </h1>  
+    </div>
+    <div id="one">
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#program">programs</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#membership">Membership</a>
+        <a href="#contact">Contacts</a>
+        </div> 
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Build your Body</h1>
+            <h2>Build your confindence</h2>
+            <p>Your fitness journey starts here </p>
+            <button onclick="location.href='#registration'"> Join Now
+            </button>
+        </div>
+    </section>
+    <section id="about">
+        <div class="about-content">
+    <h2>About Gym Fitness</h2>
+  <p>
+        Welcome to Gym Fitness, where we help you build strength,
+        improve fitness, and achieve your health goals.
+  </p>
+    <h3>Our Fitness Programs</h3>
+  <p>
+        We offer different workout programs designed for beginners
+        and experienced fitness enthusiasts.
+    </p>
+    <ul>
+        <li>Strength Training</li>
+        <li>Weight Loss Programs</li>
+        <li>Muscle Building</li>
+        <li>Cardio Training</li>
+        <li>Personal Training</li>
+    </ul>
+    </div>
+</section>
+<section id="program">
+    <h2>Our Workout Programs</h2>
+    <div class="program-container">
+        <div class="program-card">
+            <img src="./assets/Images/strngth training.jpg" alt="">
+            <h3>Strength Training</h3>
+            <p>Build your strength and improve your overall power.</p>
+        </div>
+        <div class="program-card">
+            <img src="./assets/Images/weight loss.avif" alt="">
+            <h3>Weight Loss</h3>
+            <p>Burn calories and achieve your fitness goals.</p>
+        </div>
+        <div class="program-card">
+            <img src="./assets/Images/muscle building.webp" alt="">
+            <h3>Muscle Building</h3>
+            <p>Build muscles with professional workout routines.</p>
+        </div>
+       <div class="program-card">
+            <img src="./assets/Images/cardio training.jpg" alt="">
+            <h3>Cardio Training</h3>
+            <p>Improve your stamina and cardiovascular fitness.</p>
+        </div>
+         <div class="program-card">
+            <img src="./assets/Images/personal training.avif" alt="">
+            <h3>Personal Training</h3>
+            <p>We provide Training with Personal assistance</p>
+        </div>
+    </div>
+</section>  
+<section id="membership">
+    <h2>Membership Plans</h2>
+    <div class="membership-container">
+        <div class="membership-card">
+            <h3>Basic</h3>
+            <h4>1 Month</h4>
+            <p>₹999</p>
+            <button onclick="location.href='#registration'">
+    Join Now
+</button>
+        </div>
+        <div class="membership-card">
+            <h3>Standard</h3>
+            <h4>3 Months</h4>
+            <p>₹2499</p>
+           <button onclick="location.href='#registration'">
+    Join Now
+</button>
+        </div>
+        <div class="membership-card">
+            <h3>Premium</h3>
+            <h4>6 Months</h4>
+            <p>₹4499</p>
+           <button onclick="location.href='#registration'">
+    Join Now
+</button>
+        </div>
+        <div class="membership-card">
+            <h3>Pro</h3>
+            <h4>1 Year</h4>
+            <p>₹7999</p>
+          <button  onclick="location.href='#registration'">
+    Join Now
+</button>
+        </div>
+    </div>
+</section>
+<section id="trainers">
+    <h2>Our Professional Trainers</h2>
+    <div class="trainer-container">
+        <div class="trainer-card">
+            <img src="./assets/Images/trainer 1.webp" alt="Trainer">
+            <h3>John Smith</h3>
+            <h4>Strength Trainer</h4>
+            <p>Specialist in strength training and muscle development.</p>
+        </div>
+        <div class="trainer-card">
+            <img src="./assets/Images/trainer 2.jpg" alt="Trainer">
+            <h3>David Wilson</h3>
+            <h4>Fitness Trainer</h4>
+            <p>Helps members achieve their fitness and weight loss goals.</p>
+        </div>
+        <div class="trainer-card">
+            <img src="./assets/Images/trainer 3.webp" alt="Trainer">
+            <h3>Sarah Johnson</h3>
+            <h4>Personal Trainer</h4>
+            <p>Provides personalized workout plans and fitness guidance.</p>
+        </div>
+    </div>
+</section>
+<section id="registration">
+    <h2>Join Gym Fitness</h2>
+    <div id="member-count">
+    Total Members: <span id="total-members">0</span>
+</div>
+    <form id="registration-form">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+
+        <label for="plan">Select Membership</label>
+        <select id="plan">
+            <option value="">Select a plan</option>
+            <option value="Basic">Basic - 1 Month</option>
+            <option value="Standard">Standard - 3 Months</option>
+            <option value="Premium">Premium - 6 Months</option>
+            <option value="Pro">Pro - 1 Year</option>
+        </select>
+        <button type="submit">Register</button>
+        <p id="message"></p>
+    </form>
+</section>
+<section id="member-details">
+    <h2>Registered Members</h2>
+    <div id="members-list">
+    </div>
+</section>  
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <p>Address: Hyderabad, Telangana</p>
+            <p>Phone: +91 9876543210</p>
+            <p>Email: gymfitness@gmail.com</p>
+        </div>
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+            <p id="contact-message"></p>
+        </form>
+    </div>
+</section>
+     <script src="./assets/JS/project.js"></script>
+</body>
+</html>
